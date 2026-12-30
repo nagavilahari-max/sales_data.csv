@@ -1,0 +1,20 @@
+Total Revenue = SUM(sales_data[revenue])
+Total Cost = SUM(sales_data[cost])
+Total Profit = SUM(sales_data[profit])
+Profit Margin % = DIVIDE([Total Profit], [Total Revenue], 0)
+
+Top Region Profit =
+MAXX(
+    VALUES(sales_data[region]),
+    [Total Profit]
+)
+
+Most Profitable Product =
+TOPN(
+    1,
+    SUMMARIZE(sales_data, sales_data[product], "ProdProfit", [Total Profit]),
+    [ProdProfit],
+    DESC
+)
+
+Monthly Profit = CALCULATE([Total Profit], ALLEXCEPT(sales_data, sales_data[order_date]))
