@@ -1,0 +1,9 @@
+# 01 — Sales Performance Dashboard (Excel, Power BI)
+
+## Objective
+Identify the top-performing region, most profitable product, and weakest revenue/profit months from `sales_data.csv`.
+
+## Files
+- `02_generate_sales_data.py`: Generates synthetic `sales_data.csv` plus intentional dirty rows for Project 02.
+- `03_excel_formulas_guide.md`: Excel formulas and Pivot Table setup.
+- `04_powerbi_dax_measures.dax`: Power BI KPI and ranking measures.
